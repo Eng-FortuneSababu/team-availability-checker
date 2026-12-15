@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Team Availability</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Team availability</h1>
+    <p id="summary" class="summary" aria-live="polite">Loading…</p>
+  </header>
+  <div id="banner" class="banner" role="alert" hidden></div>
+  <main id="grid" class="grid" aria-label="Team members"></main>
+  <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</body>
+</html>
